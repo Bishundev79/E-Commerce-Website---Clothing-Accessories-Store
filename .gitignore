@@ -1,0 +1,181 @@
+# Dependencies
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# Production builds
+dist/
+build/
+
+# Environment variables
+.env
+.env.local
+.env.development.local
+.env.test.local
+.env.production.local
+
+# Logs
+logs
+*.log
+
+# Runtime data
+pids
+*.pid
+*.seed
+*.pid.lock
+
+# Coverage directory used by tools like istanbul
+coverage/
+
+# nyc test coverage
+.nyc_output
+
+# Dependency directories
+jspm_packages/
+
+# Optional npm cache directory
+.npm
+
+# Optional REPL history
+.node_repl_history
+
+# Output of 'npm pack'
+*.tgz
+
+# Yarn Integrity file
+.yarn-integrity
+
+# dotenv environment variables file
+.env
+
+# parcel-bundler cache (https://parceljs.org/)
+.cache
+.parcel-cache
+
+# next.js build output
+.next
+
+# nuxt.js build output
+.nuxt
+
+# vuepress build output
+.vuepress/dist
+
+# Serverless directories
+.serverless
+
+# FuseBox cache
+.fusebox/
+
+# DynamoDB Local files
+.dynamodb/
+
+# TernJS port file
+.tern-port
+
+# Stores VSCode versions used for testing VSCode extensions
+.vscode-test
+
+# OS generated files
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+
+# IDE files
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# Temporary files
+*.tmp
+*.temp
+
+# Package lock files (optional, if you want to ignore them)
+# package-lock.json
+
+# Personal files
+../../.CFUserTextEncoding
+../../.DS_Store
+../../.android/
+../../.bash_history
+../../.bash_profile.swp
+../../.cache/
+../../.codex/
+../../.conda/
+../../.condarc
+../../.config/
+../../.gitconfig
+../../.idlerc/
+../../.ipython/
+../../.jupyter/
+../../.keras/
+../../.lesshst
+../../.local/
+../../.m2/
+../../.matplotlib/
+../../.mysql_history
+../../.npm/
+../../.openjfx/
+../../.oplus_controlService_pid_flag
+../../.oplus_devicespace_pid_flag
+../../.packettracer
+../../.pyenv/
+../../.python_history
+../../.redhat/
+../../.ssh/
+../../.streamlit/
+../../.viminfo
+../../.vscode/
+../../.warp/
+../../.zcompdump
+../../.zprofile
+../../.zsh_history
+../../.zsh_sessions/
+../../.zshenv
+../../.zshenv.swp
+../../.zshrc
+../../.zshrc.save
+../../1stprogram.c
+../../1ststatic.html
+../../2ndprac.html
+../../3rdprac.html
+../../AI_experiments/
+../../ATM_PROJECT/
+../../Applications/
+../../CLIMATE_CHANGE/
+../../Cisco Packet Tracer 8.2.2/
+../../Climate_change_prediction/
+../../Climate_change_prediction_pune1/
+../../Data-Science-End-To-End/
+../../Documents/
+../../Downloads/
+../../Figure_2_12.png
+../../Finalize Resume - Zety.html
+../../Finalize Resume - Zety_files/
+../../IdeaProjects/
+../../Library/
+../../Movies/
+../../Music/
+../../Pictures/
+../../Public/
+../../PyCharmMiscProject/
+../../PycharmProjects/
+../../PythonProject/
+../../climate_change_prediction_pune/
+../../climate_prediction_pune/
+../../colllege_id_onedrive/
+../../java_error_in_pycharm.hprof
+../../miniconda3/
+../../nepse.pdf
+../../pqc-secure-messenger/
+../../pune_forecast/
+../../webdoc.html
+../../whatsapp-chat-analysis/
+../../whatsapp/
