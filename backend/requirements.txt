@@ -1,0 +1,51 @@
+# Django and REST Framework
+Django==4.2.7
+djangorestframework==3.14.0
+django-cors-headers==4.3.1
+djangorestframework-simplejwt==5.3.0
+
+# MongoDB Integration
+pymongo==4.6.0
+mongoengine==0.27.0
+
+# Image Processing
+Pillow>=10.0.0
+
+# Environment Variables
+python-decouple==3.8
+
+# API Documentation
+drf-spectacular==0.26.5
+
+# Caching and Background Tasks
+redis==5.0.1
+celery==5.3.4
+
+# Email
+django-anymail==10.2
+
+# File Storage
+boto3==1.34.0
+django-storages==1.14.2
+
+# Security
+django-ratelimit==4.1.0
+django-guardian==2.4.0
+
+# Development Tools
+django-debug-toolbar==4.2.0
+django-extensions==3.2.3
+
+# Testing
+pytest==7.4.3
+pytest-django==4.7.0
+factory-boy==3.3.0
+
+# Production
+gunicorn==21.2.0
+whitenoise==6.6.0
+
+# Utilities
+requests==2.31.0
+python-slugify==8.0.1
+django-filter==23.5
